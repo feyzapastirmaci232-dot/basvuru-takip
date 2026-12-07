@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Uygulamanın renk paleti */
+@theme {
+  --color-lacivert: #14213D;
+  --color-turuncu: #F47230;
+  --color-krem: #F7F6F2;
+  --font-sans: "Inter", ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+  @apply bg-krem text-lacivert antialiased;
+}
