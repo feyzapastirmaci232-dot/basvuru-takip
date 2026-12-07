@@ -2,7 +2,7 @@
 
 İş başvurularını tek ekranda, kanban panosu üzerinde takip etmeni sağlayan bir web uygulaması. Her başvuru bir kart olarak **Başvuruldu → Mülakat → Teklif → Olumsuz** sütunları arasında ilerler. Bütün veriler tarayıcının **LocalStorage** alanında saklanır, yani sayfayı yenilesen de kaybolmaz.
 
-🔗 **Canlı demo:** [CANLI_LINK_BURAYA](CANLI_LINK_BURAYA)
+🔗 **Canlı demo:** [https://kariyer-rotasi-feyza.netlify.app](https://kariyer-rotasi-feyza.netlify.app)
 
 ![Kariyer Rotası ekran görüntüsü](docs/ekran-goruntusu.png)
 
@@ -39,7 +39,7 @@ Bilgisayarında [Node.js](https://nodejs.org) (20.19 veya üzeri) kurulu olmalı
 
 ```bash
 # 1. Depoyu klonla
-git clone https://github.com/KULLANICI_ADIN/basvuru-takip.git
+git clone https://github.com/feyzapastirmaci232-dot/basvuru-takip.git
 cd basvuru-takip
 
 # 2. Bağımlılıkları yükle
